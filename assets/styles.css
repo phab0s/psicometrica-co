@@ -4,8 +4,8 @@
    footer, botón flotante de WhatsApp y diseño responsive.
    ============================================================ */
 
-/* Importar fuente Lato de Google Fonts */
-@import url('https://fonts.googleapis.com/css2?family=Lato:ital,wght@0,100;0,300;0,400;0,700;0,900;1,100;1,300;1,400;1,700;1,900&display=swap');
+/* Importar fuente Lato de Google Fonts (solo pesos usados) */
+@import url('https://fonts.googleapis.com/css2?family=Lato:ital,wght@0,400;0,700;0,900;1,400&display=swap');
 
 :root {
     /* Colores principales */
