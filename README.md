@@ -18,13 +18,16 @@ WEB/
 ├── soluciones.html             # Soluciones
 ├── clientes.html               # Clientes
 ├── contacto.html               # Contacto (WhatsApp, email, teléfono)
-├── calculadora-ejemplo-vm.html # Demo: calculadora de costos (noindex)
+├── calculadora-vm.html         # Calculadora de costos - Laboratorios VM (noindex)
+├── politica-datos.html         # Política de Tratamiento de Datos Personales
 ├── 404.html                    # Página de error personalizada
 ├── assets/
 │   ├── styles.css              # Estilos compartidos del sitio
 │   ├── main.js                 # JS compartido (menú móvil)
 │   └── *.png / *.webp          # Logo e imágenes
 ├── .htaccess                   # URLs limpias, caché, gzip, 404
+├── .dockerignore               # Excluye archivos internos del contenedor
+├── .gitignore                  # Excluye borradores y archivos del SO
 ├── Dockerfile                  # Imagen PHP 8.2 + Apache para Render
 ├── robots.txt
 └── sitemap.xml
@@ -56,7 +59,7 @@ El sitio se sirve desde un contenedor **PHP 8.2 + Apache** definido en el `Docke
 
 El `.htaccess` proporciona:
 
-- **URLs limpias**: `/nosotros`, `/soluciones`, `/clientes`, `/contacto`, `/calculadora-ejemplo-vm`
+- **URLs limpias**: `/nosotros`, `/soluciones`, `/clientes`, `/contacto`, `/calculadora-vm`, `/politica-datos`
 - **Página 404 personalizada** (`404.html`)
 - **Compresión GZIP** y **cabeceras de caché** para CSS, JS, imágenes y fuentes
 
@@ -68,4 +71,4 @@ El `.htaccess` proporciona:
 
 ## 📄 Licencia
 
-© 2025 PsicoMétrica Consultores S.A.S. Todos los derechos reservados.
+© 2026 PsicoMétrica Consultores S.A.S. Todos los derechos reservados.

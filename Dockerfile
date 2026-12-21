@@ -1,8 +1,8 @@
 # Usar la imagen oficial de PHP (versión 8.2) con el servidor web Apache
 FROM php:8.2-apache
 
-# Habilitar el módulo mod_rewrite de Apache
-RUN a2enmod rewrite
+# Habilitar módulos de Apache usados por .htaccess
+RUN a2enmod rewrite expires deflate headers
 
 # Copiar todos los archivos de tu proyecto a la carpeta pública del servidor
 COPY . /var/www/html/

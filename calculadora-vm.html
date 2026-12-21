@@ -303,13 +303,13 @@
                 </div>
                 <div class="footer-section">
                     <h3>Contacto</h3>
-                    <p><i class="fas fa-envelope"></i> info@psicometrica.co</p>
-                    <p><i class="fas fa-phone"></i> +57 310-2594866</p>
+                    <p><i class="fas fa-envelope"></i> <a href="mailto:info@psicometrica.co">info@psicometrica.co</a></p>
+                    <p><i class="fas fa-phone"></i> <a href="tel:+573102594866">+57 310-2594866</a></p>
                     <p><i class="fas fa-map-marker-alt"></i> Bogotá, Colombia</p>
                 </div>
             </div>
             <div class="footer-bottom">
-                <p>&copy; 2025 PsicoMétrica Consultores S.A.S. Todos los derechos reservados. · <a href="/politica-datos">Política de Tratamiento de Datos</a></p>
+                <p>&copy; 2026 PsicoMétrica Consultores S.A.S. Todos los derechos reservados. · <a href="/politica-datos">Política de Tratamiento de Datos</a></p>
             </div>
         </div>
     </footer>
@@ -373,10 +373,10 @@
             const incluir = document.getElementById('toggleReclutamiento').checked;
 
             if (incluir) {
-                const vOp = parseInt(document.getElementById('vacOperativo').value) || 0;
-                const vTec = parseInt(document.getElementById('vacTecnico').value) || 0;
-                const vProf = parseInt(document.getElementById('vacProfesional').value) || 0;
-                const vDir = parseInt(document.getElementById('vacDirectivo').value) || 0;
+                const vOp = Math.max(0, parseInt(document.getElementById('vacOperativo').value) || 0);
+                const vTec = Math.max(0, parseInt(document.getElementById('vacTecnico').value) || 0);
+                const vProf = Math.max(0, parseInt(document.getElementById('vacProfesional').value) || 0);
+                const vDir = Math.max(0, parseInt(document.getElementById('vacDirectivo').value) || 0);
 
                 document.getElementById('salarioDirectivoWrap').style.display = vDir > 0 ? 'block' : 'none';
 

@@ -1,0 +1,7 @@
+# Documentos internos de trabajo
+*.docx
+
+# Archivos del sistema operativo
+.DS_Store
+Thumbs.db
+desktop.ini
