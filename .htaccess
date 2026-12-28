@@ -15,7 +15,7 @@ RewriteRule ^nosotros/?$ nosotros.html [L]
 RewriteRule ^soluciones/?$ soluciones.html [L]
 
 # La página Portafolio se integró en Soluciones
-RewriteRule ^portafolio(\.html)?/?$ https://psicometrica.co/soluciones [R=302,L]
+RewriteRule ^portafolio(\.html)?/?$ https://psicometrica.co/soluciones [R=301,L]
 
 # Redirigir /clientes a clientes.html
 RewriteRule ^clientes/?$ clientes.html [L]
