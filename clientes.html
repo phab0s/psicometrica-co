@@ -49,6 +49,7 @@
         .case-card:nth-child(3) { animation-delay: 0.3s; }
         .case-card:nth-child(4) { animation-delay: 0.4s; }
         .case-card:nth-child(5) { animation-delay: 0.5s; }
+        .case-card:nth-child(6) { animation-delay: 0.6s; }
 
         @keyframes fadeInUp {
             to {
@@ -173,6 +174,11 @@
             height: 140px;
         }
 
+        /* Logo horizontal, un poco más ancho para que se lea completo */
+        .client-logo img[src*="wienerlab"] {
+            width: 200px;
+        }
+
         /* Solo Adidas y Manpower en blanco/invertido */
         .client-logo img.invert {
             filter: brightness(0) invert(1);
@@ -268,6 +274,7 @@
                 <li><a href="/">Inicio</a></li>
                 <li><a href="/nosotros">Nosotros</a></li>
                 <li><a href="/soluciones">Soluciones</a></li>
+                <li><a href="/portafolio">Portafolio</a></li>
                 <li><a href="/clientes">Clientes</a></li>
                 <li><a href="/contacto">Contacto</a></li>
             </ul>
@@ -337,6 +344,16 @@
                             <img src="assets/udistrital.png" alt="Logo Universidad Distrital" loading="lazy">
                         </div>
                                                  <p>Alianza estratégica para el desarrollo de instrumentos de evaluación especializados en el sector público, incluyendo validación de competencias, diseño de bancos de preguntas de conocimientos específicos y consultoría en procesos de selección para cargos de alta responsabilidad.</p>
+                    </div>
+                    
+                </div>
+
+                <div class="case-card">
+                    <div class="case-header">
+                        <div class="client-logo">
+                            <img src="assets/wienerlab.png" alt="Logo Wiener lab" loading="lazy">
+                        </div>
+                        <p>Evaluación psicotécnica en línea construida según las exigencias del cargo, con informe individual interpretado y verificación de referencias laborales.</p>
                     </div>
                     
                 </div>

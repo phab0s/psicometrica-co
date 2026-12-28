@@ -1,0 +1,409 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portafolio de Servicios - PsicoMétrica Consultores S.A.S</title>
+    <meta name="description" content="Portafolio de servicios de evaluación psicométrica: selección de personal, construcción de pruebas, medición organizacional y desarrollo, para el sector público y privado.">
+    <meta name="keywords" content="portafolio de servicios, evaluación psicométrica, pruebas de conocimientos, concursos, selección de personal, Colombia">
+    
+    <!-- Canonical URL -->
+    <link rel="canonical" href="https://psicometrica.co/portafolio">
+
+    <!-- Favicon -->
+    <link rel="icon" type="image/x-icon" href="favicon.ico">
+    <link rel="apple-touch-icon" sizes="180x180" href="apple-touch-icon.png">
+    <link rel="icon" type="image/png" sizes="96x96" href="android-chrome-96x96.png">
+    <link rel="icon" type="image/png" sizes="32x32" href="favicon-32x32.png">
+    <link rel="icon" type="image/png" sizes="16x16" href="favicon-16x16.png">
+    
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <!-- Estilos compartidos del sitio -->
+    <link rel="stylesheet" href="assets/styles.css">
+    
+    <style>
+        /* Estilos específicos de la página Portafolio */
+        .bloque {
+            padding: 5rem 0;
+        }
+
+        .bloque.gris {
+            background: var(--gris-claro);
+        }
+
+        .bloque.claro {
+            background: var(--fondo-claro);
+        }
+
+        .bloque .section-title.con-texto {
+            margin-bottom: 1rem;
+        }
+
+        .intro {
+            max-width: 46rem;
+            margin: 0 auto 3rem;
+            text-align: center;
+            font-size: 1.1rem;
+        }
+
+        .rejilla {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(min(300px, 100%), 1fr));
+            gap: 2rem;
+        }
+
+        .rejilla.cuatro {
+            grid-template-columns: repeat(auto-fit, minmax(min(240px, 100%), 1fr));
+            gap: 1.5rem;
+        }
+
+        .aspecto {
+            border-top: 3px solid var(--verde-vibrante);
+            padding-top: 1rem;
+        }
+
+        .aspecto h3,
+        .tarjeta h3,
+        .tarjeta h4 {
+            font-size: 1.25rem;
+            line-height: 1.3;
+            margin-bottom: 0.4rem;
+        }
+
+        .tarjeta {
+            background: var(--blanco);
+            border: 1px solid var(--borde);
+            border-radius: 15px;
+            padding: 1.6rem 1.5rem;
+        }
+
+        .area {
+            display: flex;
+            background: var(--blanco);
+            border-radius: 15px;
+            overflow: hidden;
+            box-shadow: 0 4px 20px rgba(0,0,0,0.1);
+        }
+
+        .area + .area {
+            margin-top: 2rem;
+        }
+
+        .area-head {
+            flex: 0 0 300px;
+            background: linear-gradient(135deg, var(--azul-marino) 0%, var(--azul-marino) 35%, #0F766E 100%);
+            color: var(--blanco);
+            padding: 2rem;
+        }
+
+        .area-head i {
+            font-size: 2rem;
+            margin-bottom: 1rem;
+        }
+
+        .area-head h3 {
+            color: var(--blanco);
+            font-size: 1.5rem;
+            line-height: 1.25;
+            margin-bottom: 0.75rem;
+        }
+
+        .area-body {
+            flex: 1;
+            padding: 2rem;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            gap: 1.25rem;
+        }
+
+        .area-item h4 {
+            font-size: 1.15rem;
+            margin-bottom: 0.2rem;
+        }
+
+        .sector {
+            font-size: 1.4rem;
+            margin: 0 0 1.25rem;
+        }
+
+        .rejilla + .sector {
+            margin-top: 2.5rem;
+        }
+
+        @media (max-width: 768px) {
+            .bloque {
+                padding: 3.5rem 0;
+            }
+
+            .area {
+                flex-direction: column;
+            }
+
+            .area-head {
+                flex-basis: auto;
+            }
+
+            .area-head,
+            .area-body {
+                padding: 1.5rem;
+            }
+        }
+    </style>
+</head>
+<body>
+    <header class="header">
+        <nav class="nav-container">
+            <div class="logo">
+                <a href="/">
+                    <img src="assets/logo.png" alt="PsicoMétrica Consultores">
+                </a>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="/">Inicio</a></li>
+                <li><a href="/nosotros">Nosotros</a></li>
+                <li><a href="/soluciones">Soluciones</a></li>
+                <li><a href="/portafolio">Portafolio</a></li>
+                <li><a href="/clientes">Clientes</a></li>
+                <li><a href="/contacto">Contacto</a></li>
+            </ul>
+            <button class="mobile-menu-btn" aria-label="Abrir menú de navegación" aria-expanded="false">
+                <i class="fas fa-bars"></i>
+            </button>
+        </nav>
+    </header>
+
+    <section class="hero">
+        <div class="hero-content">
+            <h1>Portafolio de Servicios</h1>
+            <p>Evaluación psicométrica y desarrollo organizacional, según lo que tu organización necesita</p>
+        </div>
+    </section>
+
+    <section class="bloque">
+        <div class="container">
+            <h2 class="section-title con-texto">Partimos de tu necesidad de evaluación</h2>
+            <p class="intro">Elegir entre finalistas, construir una prueba de conocimientos y medir el clima de un equipo son necesidades distintas, y cada una exige un instrumento diferente. Por eso, antes de proponer una solución, precisamos contigo tres aspectos.</p>
+            <div class="rejilla">
+                <div class="aspecto">
+                    <h3>Qué evaluar</h3>
+                    <p>El conocimiento, la competencia o el aspecto de la organización que interesa conocer.</p>
+                </div>
+                <div class="aspecto">
+                    <h3>A quiénes</h3>
+                    <p>El nivel, el contexto y el número de personas que participarán.</p>
+                </div>
+                <div class="aspecto">
+                    <h3>Para qué</h3>
+                    <p>La decisión o la mejora que los resultados deben apoyar.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="bloque gris">
+        <div class="container">
+            <h2 class="section-title">Nuestros servicios</h2>
+                <article class="area">
+                    <div class="area-head">
+                        <i class="fas fa-user-check" aria-hidden="true"></i>
+                        <h3>Selección y promoción de personal</h3>
+                        <p>Para decidir un ingreso, un ascenso o la elección entre finalistas.</p>
+                    </div>
+                    <div class="area-body">
+                        <div class="area-item">
+                            <h4>Evaluación de candidatos</h4>
+                            <p>Pruebas de conocimientos o dominios específicos de cada cargo, junto con pruebas de razonamiento, competencias, personalidad laboral e integridad, según lo que el proceso necesite establecer.</p>
+                        </div>
+                        <div class="area-item">
+                            <h4>Cargos directivos y comerciales</h4>
+                            <p>Evaluación de finalistas cuando la decisión exige una lectura más detallada de cada persona.</p>
+                        </div>
+                        <div class="area-item">
+                            <h4>Convocatorias y concursos</h4>
+                            <p>Pruebas y bancos de preguntas para procesos de selección del sector público y del sector privado, desde concursos hasta convocatorias masivas.</p>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="area">
+                    <div class="area-head">
+                        <i class="fas fa-pen-ruler" aria-hidden="true"></i>
+                        <h3>Construcción y adaptación de instrumentos</h3>
+                        <p>Para medir algo que las pruebas existentes no cubren bien.</p>
+                    </div>
+                    <div class="area-body">
+                        <div class="area-item">
+                            <h4>Diseño de pruebas</h4>
+                            <p>Instrumentos de conocimientos, aptitudes, juicio situacional, integridad y personalidad laboral.</p>
+                        </div>
+                        <div class="area-item">
+                            <h4>Adaptación de instrumentos</h4>
+                            <p>Ajuste del lenguaje y del contenido a la población que va a responder.</p>
+                        </div>
+                        <div class="area-item">
+                            <h4>Análisis psicométrico</h4>
+                            <p>Procesamiento de datos, revisión de la calidad de la medición e interpretación de resultados.</p>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="area">
+                    <div class="area-head">
+                        <i class="fas fa-chart-column" aria-hidden="true"></i>
+                        <h3>Medición organizacional</h3>
+                        <p>Para conocer el estado de la organización y hacer seguimiento a los cambios.</p>
+                    </div>
+                    <div class="area-body">
+                        <div class="area-item">
+                            <h4>Clima y cultura</h4>
+                            <p>Medición de la percepción de los equipos y lectura de los resultados por áreas.</p>
+                        </div>
+                        <div class="area-item">
+                            <h4>Desempeño y competencias</h4>
+                            <p>Evaluación del desempeño y de las competencias como base para planes de mejora.</p>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="area">
+                    <div class="area-head">
+                        <i class="fas fa-sitemap" aria-hidden="true"></i>
+                        <h3>Organización y desarrollo</h3>
+                        <p>Para ordenar el trabajo y fortalecer las capacidades de los equipos.</p>
+                    </div>
+                    <div class="area-body">
+                        <div class="area-item">
+                            <h4>Perfiles, funciones y cargas</h4>
+                            <p>Rediseño institucional, manuales de funciones y estudios de cargas de trabajo.</p>
+                        </div>
+                        <div class="area-item">
+                            <h4>Formación</h4>
+                            <p>Programas por competencias, liderazgo y trabajo en equipo, con evaluación de su impacto.</p>
+                        </div>
+                        <div class="area-item">
+                            <h4>Estrategia y conocimiento</h4>
+                            <p>Indicadores estratégicos y apoyo a la gestión del conocimiento.</p>
+                        </div>
+                    </div>
+                </article>
+        </div>
+    </section>
+
+    <section class="bloque">
+        <div class="container">
+            <h2 class="section-title">Qué recibe tu organización</h2>
+            <div class="rejilla cuatro">
+                <div class="tarjeta">
+                    <h3>Informes interpretados</h3>
+                    <p>Resultados explicados en un lenguaje claro, por persona, por grupo o por área.</p>
+                </div>
+                <div class="tarjeta">
+                    <h3>Lectura de conjunto</h3>
+                    <p>Cuando participan varias personas, una comparación hecha con los mismos criterios.</p>
+                </div>
+                <div class="tarjeta">
+                    <h3>Reunión de resultados</h3>
+                    <p>Un espacio con tu equipo para explicar los hallazgos y resolver inquietudes.</p>
+                </div>
+                <div class="tarjeta">
+                    <h3>Respaldo técnico</h3>
+                    <p>La documentación del instrumento y los límites con que deben leerse sus resultados.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="bloque claro">
+        <div class="container">
+            <h2 class="section-title con-texto">Experiencia</h2>
+            <p class="intro">Hemos trabajado con entidades públicas, universidades y empresas privadas.</p>
+            <h3 class="sector">Sector público</h3>
+            <div class="rejilla cuatro">
+                <div class="tarjeta">
+                    <h4>Universidad Nacional de Colombia</h4>
+                    <p>Pruebas de conocimientos, de competencias y psicotécnicas para cargos de distintos niveles de la Rama Judicial.</p>
+                </div>
+                <div class="tarjeta">
+                    <h4>Universidad Distrital</h4>
+                    <p>Bancos de preguntas de conocimientos específicos, validación de competencias y consultoría para la selección en cargos de alta responsabilidad.</p>
+                </div>
+                <div class="tarjeta">
+                    <h4>Alcaldía de Soacha</h4>
+                    <p>Concursos internos, evaluación de competencias y asesoría en gestión del talento humano.</p>
+                </div>
+                <div class="tarjeta">
+                    <h4>Entidades departamentales y municipales</h4>
+                    <p>Evaluación de Contralores Departamentales, Secretarios Generales de Concejo Municipal y de Asamblea Departamental, y Personeros Municipales.</p>
+                </div>
+            </div>
+            <h3 class="sector">Sector privado</h3>
+            <div class="rejilla">
+                <div class="tarjeta">
+                    <h4>ManpowerGroup y sus filiales</h4>
+                    <p>Pruebas psicométricas y bancos de preguntas para selección masiva en distintas industrias, y evaluación de cargos comerciales, directivos y de servicio.</p>
+                </div>
+                <div class="tarjeta">
+                    <h4>Wiener lab.</h4>
+                    <p>Evaluación psicotécnica en línea construida según las exigencias del cargo, con informe individual interpretado y verificación de referencias laborales.</p>
+                </div>
+                <div class="tarjeta">
+                    <h4>Adidas</h4>
+                    <p>Instrumentos de evaluación multifactorial, análisis psicométrico y consultoría para iniciativas de bienestar corporativo.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="cta-section">
+        <div class="container">
+            <h2>Cuéntanos qué necesitas evaluar</h2>
+            <p>Con el propósito de la evaluación y el número de personas te preparamos una propuesta.</p>
+            <a href="/contacto" class="cta-button">Solicitar Propuesta</a>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>PsicoMétrica Consultores</h3>
+                    <p>Especialistas en evaluación psicométrica y desarrollo organizacional. Damos respuesta a tus necesidades de evaluación psicométrica.</p>
+                </div>
+                <div class="footer-section">
+                    <h3>Servicios</h3>
+                    <ul>
+                        <li><a href="/soluciones">Evaluación Psicométrica</a></li>
+                        <li><a href="/soluciones">Selección de Personal</a></li>
+                        <li><a href="/soluciones">Organización del Trabajo</a></li>
+                        <li><a href="/soluciones">Formación y Desarrollo</a></li>
+                        <li><a href="/soluciones">Gestión del Conocimiento</a></li>
+                        <li><a href="/soluciones">Direccionamiento Estratégico</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h3>Contacto</h3>
+                    <p><i class="fas fa-envelope"></i> <a href="mailto:info@psicometrica.co">info@psicometrica.co</a></p>
+                    <p><i class="fas fa-phone"></i> <a href="tel:+573102594866">+57 310-2594866</a></p>
+                    <p><i class="fas fa-map-marker-alt"></i> Bogotá, Colombia</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 PsicoMétrica Consultores S.A.S. Todos los derechos reservados. · <a href="/politica-datos">Política de Tratamiento de Datos</a></p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- WhatsApp Floating Button -->
+    <div class="whatsapp-float">
+        <a href="https://wa.me/573102594866?text=Hola,%20me%20interesan%20sus%20servicios%20de%20evaluación%20psicométrica" target="_blank" rel="noopener noreferrer" aria-label="Contactar por WhatsApp">
+            <i class="fab fa-whatsapp"></i>
+            <div class="tooltip">¡Escríbenos en WhatsApp!</div>
+        </a>
+    </div>
+
+    <script src="assets/main.js"></script>
+</body>
+</html>

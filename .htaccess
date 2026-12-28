@@ -14,6 +14,9 @@ RewriteRule ^nosotros/?$ nosotros.html [L]
 # Redirigir /soluciones a soluciones.html
 RewriteRule ^soluciones/?$ soluciones.html [L]
 
+# Redirigir /portafolio a portafolio.html
+RewriteRule ^portafolio/?$ portafolio.html [L]
+
 # Redirigir /clientes a clientes.html
 RewriteRule ^clientes/?$ clientes.html [L]
 
