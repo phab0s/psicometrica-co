@@ -16,7 +16,6 @@ WEB/
 ├── index.html                  # Página principal
 ├── nosotros.html               # Nosotros
 ├── soluciones.html             # Soluciones
-├── portafolio.html             # Portafolio de servicios
 ├── clientes.html               # Clientes
 ├── contacto.html               # Contacto (WhatsApp, email, teléfono)
 ├── calculadora-vm.html         # Calculadora de costos - Laboratorios VM (noindex)
@@ -60,7 +59,7 @@ El sitio se sirve desde un contenedor **PHP 8.2 + Apache** definido en el `Docke
 
 El `.htaccess` proporciona:
 
-- **URLs limpias**: `/nosotros`, `/soluciones`, `/portafolio`, `/clientes`, `/contacto`, `/calculadora-vm`, `/politica-datos`
+- **URLs limpias**: `/nosotros`, `/soluciones`, `/clientes`, `/contacto`, `/calculadora-vm`, `/politica-datos`
 - **Página 404 personalizada** (`404.html`)
 - **Compresión GZIP** y **cabeceras de caché** para CSS, JS, imágenes y fuentes
 

@@ -352,17 +352,6 @@ h1, h2, h3, h4, h5, h6 {
 }
 
 /* Responsive Design */
-/* Con seis opciones, el menú necesita menos espacio en tabletas */
-@media (min-width: 769px) and (max-width: 960px) {
-    .nav-menu {
-        gap: 1rem;
-    }
-
-    .logo img {
-        height: 45px;
-    }
-}
-
 @media (max-width: 768px) {
     /* El contenedor envuelve: logo y botón en la primera fila,
        el menú se despliega debajo (se abre con .active desde main.js) */

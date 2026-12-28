@@ -25,76 +25,118 @@
 
     <style>
         /* Estilos específicos de la página Soluciones */
-        .services-section {
+        .bloque {
             padding: 5rem 0;
-            background: var(--blanco);
         }
 
-        .cases-grid {
-            display: grid;
-            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
-            gap: 2rem;
-        }
-
-        .case-card {
+        .bloque.gris {
             background: var(--gris-claro);
-            border-radius: 15px;
-            overflow: hidden;
-            box-shadow: 0 4px 20px rgba(0,0,0,0.1);
-            transition: transform 0.3s ease;
         }
 
-        .case-card:hover {
-            transform: translateY(-5px);
-        }
-
-        .case-header {
-            background: linear-gradient(135deg, var(--azul-marino), var(--verde-vibrante));
-            color: var(--blanco);
-            padding: 1.5rem;
-            text-align: center;
-        }
-
-        .case-header h3 {
-            color: var(--blanco);
-            margin-bottom: 0.5rem;
-        }
-
-        .case-header p {
-            opacity: 0.9;
-            margin: 0;
-        }
-
-        .case-content {
-            padding: 1.5rem;
-        }
-
-        .case-content h4 {
-            color: var(--azul-marino);
+        .bloque .section-title.con-texto {
             margin-bottom: 1rem;
         }
 
-        .case-content h4:not(:first-child) {
+        .intro {
+            max-width: 46rem;
+            margin: 0 auto 3rem;
+            text-align: center;
+            font-size: 1.1rem;
+        }
+
+        .rejilla {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(min(300px, 100%), 1fr));
+            gap: 2rem;
+        }
+
+        .rejilla.cuatro {
+            grid-template-columns: repeat(auto-fit, minmax(min(240px, 100%), 1fr));
+            gap: 1.5rem;
+        }
+
+        .aspecto {
+            border-top: 3px solid var(--verde-vibrante);
+            padding-top: 1rem;
+        }
+
+        .aspecto h3,
+        .tarjeta h3,
+        .tarjeta h4 {
+            font-size: 1.25rem;
+            line-height: 1.3;
+            margin-bottom: 0.4rem;
+        }
+
+        .tarjeta {
+            background: var(--blanco);
+            border: 1px solid var(--borde);
+            border-radius: 15px;
+            padding: 1.6rem 1.5rem;
+        }
+
+        .area {
+            display: flex;
+            background: var(--blanco);
+            border-radius: 15px;
+            overflow: hidden;
+            box-shadow: 0 4px 20px rgba(0,0,0,0.1);
+        }
+
+        .area + .area {
             margin-top: 2rem;
         }
 
-        .case-content ul {
-            list-style: none;
-            padding: 0;
+        .area-head {
+            flex: 0 0 300px;
+            background: linear-gradient(135deg, var(--azul-marino) 0%, var(--azul-marino) 35%, #0F766E 100%);
+            color: var(--blanco);
+            padding: 2rem;
         }
 
-        .case-content li {
-            padding: 0.5rem 0;
-            position: relative;
-            padding-left: 1.5rem;
+        .area-head i {
+            font-size: 2rem;
+            margin-bottom: 1rem;
         }
 
-        .case-content li::before {
-            content: '✓';
-            position: absolute;
-            left: 0;
-            color: var(--verde-vibrante);
-            font-weight: bold;
+        .area-head h3 {
+            color: var(--blanco);
+            font-size: 1.5rem;
+            line-height: 1.25;
+            margin-bottom: 0.75rem;
+        }
+
+        .area-body {
+            flex: 1;
+            padding: 2rem;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            gap: 1.25rem;
+        }
+
+        .area-item h4 {
+            font-size: 1.15rem;
+            margin-bottom: 0.2rem;
+        }
+
+        @media (max-width: 768px) {
+            .bloque {
+                padding: 3.5rem 0;
+            }
+
+            .area {
+                flex-direction: column;
+            }
+
+            .area-head {
+                flex-basis: auto;
+            }
+
+            .area-head,
+            .area-body {
+                padding: 1.5rem;
+            }
         }
 
         /* Process Section */
@@ -182,7 +224,6 @@
                 <li><a href="/">Inicio</a></li>
                 <li><a href="/nosotros">Nosotros</a></li>
                 <li><a href="/soluciones">Soluciones</a></li>
-                <li><a href="/portafolio">Portafolio</a></li>
                 <li><a href="/clientes">Clientes</a></li>
                 <li><a href="/contacto">Contacto</a></li>
             </ul>
@@ -196,122 +237,139 @@
     <section class="hero">
         <div class="hero-content">
             <h1>Nuestras Soluciones</h1>
-            <p>Ofrecemos servicios integrales en evaluación psicométrica y desarrollo organizacional</p>
+            <p>Evaluación psicométrica y desarrollo organizacional, según lo que tu organización necesita</p>
         </div>
     </section>
 
-    <!-- Services Section -->
-    <section class="services-section">
+    <section class="bloque">
         <div class="container">
-            <h2 class="section-title">Servicios Especializados</h2>
-            <div class="cases-grid">
-                <div class="case-card">
-                    <div class="case-header">
-                        <h3>Evaluación Psicométrica</h3>
-                        <p>Instrumentos personalizados para evaluación integral</p>
-                    </div>
-                    <div class="case-content">
-                        <h4>Desafío</h4>
-                        <p>Evaluar competencias técnicas y comportamentales de manera confiable y válida para procesos de selección y desarrollo representa un reto fundamental para cualquier organización.</p>
-                        <h4>Solución</h4>
-                        <ul>
-                            <li>Diseño, construcción y validación de instrumentos para la evaluación de aptitudes, conocimientos y competencias comportamentales</li>
-                            <li>Evaluación de desempeño con metodologías científicas</li>
-                            <li>Medición y evaluación de clima y cultura organizacional</li>
-                            <li>Procesamiento, análisis psicométrico e interpretación de resultados de encuestas, pruebas e instrumentos de evaluación de atributos</li>
-                        </ul>
-                    </div>
+            <h2 class="section-title con-texto">Partimos de tu necesidad de evaluación</h2>
+            <p class="intro">Elegir entre finalistas, construir una prueba de conocimientos y medir el clima de un equipo son necesidades distintas, y cada una exige un instrumento diferente. Por eso, antes de proponer una solución, precisamos contigo tres aspectos.</p>
+            <div class="rejilla">
+                <div class="aspecto">
+                    <h3>Qué evaluar</h3>
+                    <p>El conocimiento, la competencia o el aspecto de la organización que interesa conocer.</p>
                 </div>
-
-                <div class="case-card">
-                    <div class="case-header">
-                        <h3>Selección de Personal</h3>
-                        <p>Procesos integrales de selección y reclutamiento</p>
-                    </div>
-                    <div class="case-content">
-                        <h4>Desafío</h4>
-                        <p>Garantizar procesos de selección eficientes y efectivos que permitan contratar al talento adecuado para cada posición es esencial para el éxito empresarial.</p>
-                        <h4>Solución</h4>
-                        <ul>
-                            <li>Diseño y ejecución de procesos de selección de personal del orden local y nacional</li>
-                            <li>Selección de ejecutivos, gerentes y directivos con metodologías especializadas</li>
-                            <li>Selección interna (ascensos, convocatorias cerradas) para desarrollo interno</li>
-                            <li>Evaluación integral de competencias técnicas y comportamentales</li>
-                        </ul>
-                    </div>
+                <div class="aspecto">
+                    <h3>A quiénes</h3>
+                    <p>El nivel, el contexto y el número de personas que participarán.</p>
                 </div>
-
-                <div class="case-card">
-                    <div class="case-header">
-                        <h3>Organización del Trabajo</h3>
-                        <p>Optimización de estructuras y procesos organizacionales</p>
-                    </div>
-                    <div class="case-content">
-                        <h4>Desafío</h4>
-                        <p>Crear estructuras eficientes y procesos optimizados que maximicen la productividad y el rendimiento organizacional es clave para el crecimiento sostenible.</p>
-                        <h4>Solución</h4>
-                        <ul>
-                            <li>Rediseño institucional para mejorar la eficiencia organizacional</li>
-                            <li>Análisis de procesos y procedimientos para identificar oportunidades de mejora</li>
-                            <li>Estudios de cargas de trabajo para optimizar la distribución de responsabilidades</li>
-                            <li>Diseño y rediseño de puestos de trabajo y perfiles</li>
-                            <li>Definición de mapas funcionales para clarificar roles y responsabilidades</li>
-                            <li>Elaboración y actualización de manual de funciones</li>
-                        </ul>
-                    </div>
+                <div class="aspecto">
+                    <h3>Para qué</h3>
+                    <p>La decisión o la mejora que los resultados deben apoyar.</p>
                 </div>
+            </div>
+        </div>
+    </section>
 
-                <div class="case-card">
-                    <div class="case-header">
-                        <h3>Formación y Desarrollo</h3>
-                        <p>Programas de desarrollo por competencias</p>
+    <section class="bloque gris">
+        <div class="container">
+            <h2 class="section-title">Nuestros servicios</h2>
+                <article class="area">
+                    <div class="area-head">
+                        <i class="fas fa-user-check" aria-hidden="true"></i>
+                        <h3>Selección y promoción de personal</h3>
+                        <p>Para decidir un ingreso, un ascenso o la elección entre finalistas.</p>
                     </div>
-                    <div class="case-content">
-                        <h4>Desafío</h4>
-                        <p>Desarrollar el talento interno y formar líderes capaces de impulsar el crecimiento y la innovación es fundamental para el futuro de cualquier organización.</p>
-                        <h4>Solución</h4>
-                        <ul>
-                            <li>Formulación, diseño e implementación de programas de formación (por competencias, habilidades, actitudes)</li>
-                            <li>Evaluación de impacto de programas de formación y desarrollo</li>
-                            <li>Inducción y reinducción para facilitar la integración del personal</li>
-                            <li>Formación en habilidades gerenciales, trabajo en equipo, formación en liderazgo y demás competencias orientadas hacia el desarrollo organizacional</li>
-                        </ul>
+                    <div class="area-body">
+                        <div class="area-item">
+                            <h4>Evaluación de candidatos</h4>
+                            <p>Pruebas de conocimientos o dominios específicos de cada cargo, junto con pruebas de razonamiento, competencias, personalidad laboral e integridad, según lo que el proceso necesite establecer.</p>
+                        </div>
+                        <div class="area-item">
+                            <h4>Cargos directivos y comerciales</h4>
+                            <p>Evaluación de finalistas cuando la decisión exige una lectura más detallada de cada persona. Hemos evaluado, entre otros, a Contralores Departamentales, Personeros Municipales y cargos de gerencia comercial.</p>
+                        </div>
+                        <div class="area-item">
+                            <h4>Convocatorias y concursos</h4>
+                            <p>Pruebas y bancos de preguntas para procesos de selección del sector público y del sector privado, desde concursos hasta convocatorias masivas.</p>
+                        </div>
                     </div>
+                </article>
+
+                <article class="area">
+                    <div class="area-head">
+                        <i class="fas fa-pen-ruler" aria-hidden="true"></i>
+                        <h3>Construcción y adaptación de instrumentos</h3>
+                        <p>Para medir algo que las pruebas existentes no cubren bien.</p>
+                    </div>
+                    <div class="area-body">
+                        <div class="area-item">
+                            <h4>Diseño de pruebas</h4>
+                            <p>Instrumentos de conocimientos, aptitudes, juicio situacional, integridad y personalidad laboral.</p>
+                        </div>
+                        <div class="area-item">
+                            <h4>Adaptación de instrumentos</h4>
+                            <p>Ajuste del lenguaje y del contenido a la población que va a responder.</p>
+                        </div>
+                        <div class="area-item">
+                            <h4>Análisis psicométrico</h4>
+                            <p>Procesamiento de datos, revisión de la calidad de la medición e interpretación de resultados.</p>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="area">
+                    <div class="area-head">
+                        <i class="fas fa-chart-column" aria-hidden="true"></i>
+                        <h3>Medición organizacional</h3>
+                        <p>Para conocer el estado de la organización y hacer seguimiento a los cambios.</p>
+                    </div>
+                    <div class="area-body">
+                        <div class="area-item">
+                            <h4>Clima y cultura</h4>
+                            <p>Medición de la percepción de los equipos y lectura de los resultados por áreas.</p>
+                        </div>
+                        <div class="area-item">
+                            <h4>Desempeño y competencias</h4>
+                            <p>Evaluación del desempeño y de las competencias como base para planes de mejora.</p>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="area">
+                    <div class="area-head">
+                        <i class="fas fa-sitemap" aria-hidden="true"></i>
+                        <h3>Organización y desarrollo</h3>
+                        <p>Para ordenar el trabajo y fortalecer las capacidades de los equipos.</p>
+                    </div>
+                    <div class="area-body">
+                        <div class="area-item">
+                            <h4>Perfiles, funciones y cargas</h4>
+                            <p>Rediseño institucional, análisis de procesos, mapas funcionales, manuales de funciones y estudios de cargas de trabajo.</p>
+                        </div>
+                        <div class="area-item">
+                            <h4>Formación</h4>
+                            <p>Programas por competencias, liderazgo y trabajo en equipo, inducción y reinducción, con evaluación de su impacto.</p>
+                        </div>
+                        <div class="area-item">
+                            <h4>Estrategia y conocimiento</h4>
+                            <p>Planes estratégicos, indicadores de gestión y apoyo a la gestión del conocimiento.</p>
+                        </div>
+                    </div>
+                </article>
+        </div>
+    </section>
+
+    <section class="bloque">
+        <div class="container">
+            <h2 class="section-title">Qué recibe tu organización</h2>
+            <div class="rejilla cuatro">
+                <div class="tarjeta">
+                    <h3>Informes interpretados</h3>
+                    <p>Resultados explicados en un lenguaje claro, por persona, por grupo o por área.</p>
                 </div>
-
-                <div class="case-card">
-                    <div class="case-header">
-                        <h3>Gestión del Conocimiento</h3>
-                        <p>Estrategias para el desarrollo del conocimiento organizacional</p>
-                    </div>
-                    <div class="case-content">
-                        <h4>Desafío</h4>
-                        <p>Capturar, compartir y aplicar el conocimiento interno para mantener ventajas competitivas y fomentar la innovación representa un desafío estratégico crucial.</p>
-                        <h4>Solución</h4>
-                        <ul>
-                            <li>Apoyo en la formulación de estrategia organizacional para el desarrollo, adquisición y aplicación del conocimiento</li>
-                            <li>Apoyo en la implementación de estrategias orientadas al conocimiento</li>
-                            <li>Diseño de procesos e instrumentos para seguimiento y evaluación de logros obtenidos mediante la aplicación del conocimiento</li>
-                        </ul>
-                    </div>
+                <div class="tarjeta">
+                    <h3>Lectura de conjunto</h3>
+                    <p>Cuando participan varias personas, una comparación hecha con los mismos criterios.</p>
                 </div>
-
-                <div class="case-card">
-                    <div class="case-header">
-                        <h3>Apoyo al Direccionamiento Estratégico</h3>
-                        <p>Asesoría en estrategias organizacionales</p>
-                    </div>
-                    <div class="case-content">
-                        <h4>Desafío</h4>
-                        <p>Formular e implementar estrategias que garanticen el crecimiento sostenible y la competitividad requiere orientación experta y metodologías probadas.</p>
-                        <h4>Solución</h4>
-                        <ul>
-                            <li>Asesoría en la formulación de planes estratégicos</li>
-                            <li>Apoyo en la implementación de estrategias organizacionales</li>
-                            <li>Evaluación de impacto de iniciativas estratégicas</li>
-                            <li>Desarrollo de indicadores de gestión estratégica</li>
-                        </ul>
-                    </div>
+                <div class="tarjeta">
+                    <h3>Reunión de resultados</h3>
+                    <p>Un espacio con tu equipo para explicar los hallazgos y resolver inquietudes.</p>
+                </div>
+                <div class="tarjeta">
+                    <h3>Respaldo técnico</h3>
+                    <p>La documentación del instrumento y los límites con que deben leerse sus resultados.</p>
                 </div>
             </div>
         </div>
