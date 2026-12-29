@@ -66,7 +66,7 @@ El `.htaccess` proporciona:
 ## 📞 Contacto del sitio
 
 - Email: info@psicometrica.co
-- Teléfono / WhatsApp: +57 310-2594866
+- Teléfono / WhatsApp: +57 317-6927752
 - Bogotá, Colombia
 
 ## 📄 Licencia
